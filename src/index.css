@@ -695,6 +695,22 @@ body,
   font-size: 12px;
 }
 
+/* 对话过程卡不是全屏 flex，必须给画布明确高度，否则 .kh-force-wrap 的 100% 为 0，ECharts 不初始化 */
+.kh-trace-graph-canvas {
+  height: 280px;
+  margin: 0;
+  border-top: 1px solid #f5f5f5;
+  background: #fafafa;
+}
+
+.kh-trace-graph-canvas .kh-force-wrap {
+  height: 280px;
+}
+
+.kh-trace-graph .kh-trace-node {
+  border-color: #1677ff;
+}
+
 .kh-link-grid {
   padding: 0 12px 10px;
   border-top: 1px solid #f5f5f5;
